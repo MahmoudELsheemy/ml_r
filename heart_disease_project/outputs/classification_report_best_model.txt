@@ -1,0 +1,10 @@
+Best Model: Neural Network (MLP)
+
+              precision    recall  f1-score   support
+
+  No Disease       0.75      0.87      0.81      1508
+     Disease       0.25      0.14      0.18       492
+
+    accuracy                           0.69      2000
+   macro avg       0.50      0.50      0.49      2000
+weighted avg       0.63      0.69      0.65      2000
